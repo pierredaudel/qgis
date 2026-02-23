@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22.53 27.2" width="22.53" height="27.2">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #2b59c5;
+      }
+    </style>
+  </defs>
+  <g id="PINS_POLE" data-name="PINS POLE">
+    <g>
+      <path class="cls-2" d="M22.53,11.26C22.53,4.89,17.23-.25,10.8,0,4.92.25.1,5.18,0,11.06c-.07,4.08,2.03,7.66,5.21,9.69.94.6,1.76,1.35,2.38,2.27l2.25,3.41c.67,1.02,2.16,1.02,2.84,0l2.25-3.4c.62-.94,1.46-1.69,2.41-2.3,3.12-2,5.18-5.49,5.18-9.47Z"/>
+      <circle class="cls-1" cx="11.26" cy="11.26" r="4.14"/>
+    </g>
+  </g>
+</svg>
